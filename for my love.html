@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gift For You ♡</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fff0f3, #fbd5df, #ffe9ed);
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #a64d68;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+section {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+}
+
+.heart-button {
+    border: none;
+    background: none;
+    font-size: 65px;
+    cursor: pointer;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.hidden {
+    display: none;
+}
+
+/* HEART TREE */
+
+.tree {
+    position: relative;
+    width: 300px;
+    height: 350px;
+    margin: 20px auto;
+}
+
+.trunk {
+    position: absolute;
+    width: 15px;
+    height: 170px;
+    background: #986044;
+    bottom: 0;
+    left: 143px;
+    border-radius: 10px;
+}
+
+.tree-heart {
+    position: absolute;
+    font-size: 25px;
+    animation: appear 1s ease forwards;
+    opacity: 0;
+}
+
+@keyframes appear {
+    to { opacity: 1; }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* COUNTER */
+
+.counter {
+    font-size: 25px;
+    margin: 20px;
+    font-weight: bold;
+}
+
+.small {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* LETTER */
+
+.letter {
+    background: rgba(255,255,255,.75);
+    border: 1px solid #f4bdcb;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 8px 25px #d99aab55;
+    text-align: left;
+    line-height: 1.8;
+    margin: 20px auto;
+}
+
+.letter h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    width: 85px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    box-shadow: 0 5px 15px #c9879c55;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) rotate(-5deg);
+}
+
+button.next {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: #e99ab0;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>Gift For You ♡</header>
+
+<!-- PAGE 1 -->
+<section id="page1">
+    <button class="heart-button" onclick="nextPage(2)">❤️</button>
+    <p class="message">Click the heart, love.</p>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="hidden">
+    <h2>I love you ♡</h2>
+    <p class="message">You make my world more beautiful.</p>
+    <button class="next" onclick="nextPage(3)">Continue ♡</button>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="hidden">
+    <h2>A little tree of love 🌸</h2>
+    <div class="tree" id="tree">
+        <div class="trunk"></div>
+    </div>
+    <p>Every little heart represents my appreciation for you.</p>
+    <button class="next" onclick="nextPage(4)">Next ♡</button>
+</section>
+
+<!-- PAGE 4 -->
+<section id="page4" class="hidden">
+    <h2>Our Time Together ♡</h2>
+    <p class="small">Every moment is special</p>
+    <div class="counter" id="counter">00 Days</div>
+    <p class="small">And many more memories to come.</p>
+    <button class="next" onclick="nextPage(5)">Open My Letter 💌</button>
+</section>
+
+<!-- PAGE 5 -->
+<section id="page5" class="hidden">
+    <div class="letter">
+        <h2>Dear You ♡</h2>
+        <p>
+            Hi, my love...
+            <br><br>
+            I just wanted to remind you how special
+            you are to me. Thank you for coming into
+            my life and making everything feel
+            a little more beautiful.
+            <br><br>
+            Thank you for every smile, every laugh,
+            and every moment we've shared.
+            I hope you always remember that
+            you are appreciated.
+            <br><br>
+            No matter what happens, I hope we
+            continue creating beautiful memories
+            together.
+            <br><br>
+            With love,
+            <br>
+            Someone who appreciates you ♡
+        </p>
+    </div>
+
+    <div class="cards">
+        <div class="card" onclick="alert('You are special ♡')">🐻</div>
+        <div class="card" onclick="alert('You make me smile ♡')">💗</div>
+        <div class="card" onclick="alert('Thank you for everything ♡')">🐱</div>
+        <div class="card" onclick="alert('Sending you happiness ♡')">💌</div>
+    </div>
+
+    <button class="next" onclick="nextPage(1)">Start Again ♡</button>
+</section>
+
+<footer>Made with love ♡</footer>
+
+<script>
+
+// PAGE NAVIGATION
+function nextPage(number) {
+    for(let i = 1; i <= 5; i++) {
+        document.getElementById("page" + i)
+        .classList.add("hidden");
+    }
+
+    document.getElementById("page" + number)
+    .classList.remove("hidden");
+
+    if(number === 3) createTree();
+}
+
+// CREATE HEART TREE
+function createTree() {
+    const tree = document.getElementById("tree");
+
+    if(tree.querySelectorAll(".tree-heart").length > 0)
+        return;
+
+    for(let i = 0; i < 65; i++) {
+        let heart = document.createElement("span");
+
+        heart.className = "tree-heart";
+        heart.innerHTML = ["❤️","💕","💗","💖","🌸"]
+        [Math.floor(Math.random()*5)];
+
+        heart.style.left = (30 + Math.random()*230) + "px";
+        heart.style.top = (Math.random()*180) + "px";
+        heart.style.animationDelay = (Math.random()*2) + "s";
+
+        tree.appendChild(heart);
+    }
+}
+
+// COUNTER
+// Ubah tanggal ini sesuai tanggal spesial kalian
+const startDate = new Date("2024-01-01");
+
+function updateCounter() {
+    const today = new Date();
+    const difference = today - startDate;
+    const days = Math.floor(difference / 86400000);
+
+    document.getElementById("counter").innerHTML =
+    days + " Days ♡";
+}
+
+updateCounter();
+
+</script>
+
+</body>
+</html>
