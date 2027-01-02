@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Two Years of Missing You ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 20% 20%, #263b69, transparent 35%),
+        radial-gradient(circle at 80% 80%, #34244f, transparent 35%),
+        linear-gradient(135deg, #080d1c, #101b35, #171329);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 8px white;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .2; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1.5); }
+}
+
+.container {
+    position: relative;
+    max-width: 580px;
+    width: 100%;
+    padding: 45px 28px;
+    text-align: center;
+    border: 1px solid rgba(205,218,255,.2);
+    border-radius: 28px;
+    background: rgba(255,255,255,.055);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 60px rgba(130,150,255,.12);
+}
+
+.small {
+    color: #aebfff;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 8vw, 45px);
+    font-weight: 500;
+    color: #e5eaff;
+    line-height: 1.25;
+}
+
+.subtitle {
+    margin-top: 15px;
+    color: #aebbd9;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.heart {
+    font-size: 60px;
+    color: #c3ceff;
+    margin: 28px 0;
+    animation: heartbeat 1.8s infinite;
+    text-shadow: 0 0 25px #aabaff;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.17); }
+}
+
+.intro {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #e2e7f7;
+}
+
+button {
+    margin-top: 32px;
+    padding: 14px 27px;
+    border: 1px solid rgba(195,206,255,.6);
+    border-radius: 40px;
+    background: rgba(195,206,255,.08);
+    color: #e8edff;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #c3ceff;
+    color: #10172b;
+    box-shadow: 0 0 25px rgba(195,206,255,.35);
+}
+
+#letter {
+    display: none;
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    text-align: left;
+    animation: reveal 1.3s ease;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#letter p {
+    color: #d5dcef;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.promise {
+    margin: 30px 0;
+    padding: 22px;
+    border-left: 2px solid #aebfff;
+    background: rgba(174,191,255,.07);
+    border-radius: 0 12px 12px 0;
+}
+
+.promise p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.ending {
+    text-align: center;
+    color: #dce4ff;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+.date {
+    text-align: center;
+    margin-top: 28px;
+    color: #9daedc;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #8491b1;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+    <div class="small">A STORY WRITTEN BY TIME</div>
+
+    <h1>Two Years of<br>Missing You</h1>
+
+    <div class="subtitle">
+        Some people are worth waiting for.
+    </div>
+
+    <div class="heart">♡</div>
+
+    <div class="intro">
+        Two years of missing someone,<br>
+        and one August that changed everything.
+    </div>
+
+    <button onclick="showLetter()" id="openBtn">
+        Read My Letter ♡
+    </button>
+
+    <div id="letter">
+
+        <p>
+            I don't think you will ever truly understand
+            how much I missed you during those two years.
+            It was a long time, and there were so many
+            little moments when I wished you were here.
+        </p>
+
+        <p>
+            Sometimes, I just wanted to talk to you,
+            hear your stories, share random things,
+            and know how life was treating you.
+            I missed those little things more than words could explain.
+        </p>
+
+        <p>
+            I never knew exactly when you would return.
+            All I could do was keep the memories
+            and quietly hope that someday,
+            things would feel familiar again.
+        </p>
+
+        <p>
+            Then August 2026 came.
+            And somehow, you were back.
+        </p>
+
+        <p>
+            Maybe August was just another month
+            for everyone else, but for me,
+            it became a month I'll always remember.
+            Your return brought back a happiness
+            I hadn't felt in such a long time.
+        </p>
+
+        <p>
+            Even the smallest conversations
+            became something special.
+            I was simply happy to have you around again.
+        </p>
+
+        <p>
+            I don't know what tomorrow will bring,
+            and I don't want to make promises
+            about things I cannot predict.
+            But I hope we can keep making
+            beautiful memories from here.
+        </p>
+
+        <div class="promise">
+            <p>
+                And there's one more thing I want you to know.
+            </p>
+
+            <p>
+                I still remember the promise I made to you
+                two years ago. No matter how much time passes,
+                I haven't forgotten it.
+            </p>
+
+            <p>
+                I promise that I will keep my word.
+                Whenever that day comes, wherever we meet,
+                I will do my best to make that promise come true.
+            </p>
+
+            <p>
+                Because some promises are not meant to be forgotten,
+                especially the ones made to someone
+                who means so much.
+            </p>
+        </div>
+
+        <div class="ending">
+            Two years of missing you,<br>
+            one August of finding happiness again.<br><br>
+
+            Thank you for coming back. ♡
+        </div>
+
+        <div class="date">
+            A LITTLE PIECE OF MY HEART
+        </div>
+
+    </div>
+
+    <div class="footer">
+        MADE WITH SINCERITY ♡
+    </div>
+
+</div>
+
+<script>
+const stars = document.getElementById("stars");
+
+for (let i = 0; i < 75; i++) {
+    const star = document.createElement("div");
+    star.className = "star";
+    star.style.left = Math.random() * 100 + "%";
+    star.style.top = Math.random() * 100 + "%";
+    star.style.animationDelay = Math.random() * 3 + "s";
+    stars.appendChild(star);
+}
+
+function showLetter() {
+    document.getElementById("letter").style.display = "block";
+    document.getElementById("openBtn").style.display = "none";
+}
+</script>
+
+</body>
+</html>
